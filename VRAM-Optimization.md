@@ -1,5 +1,3 @@
-# VRAM Optimization
-
 Running out of VRAM is the most common obstacle in model training. TrainStation offers several techniques to reduce VRAM usage, each with different trade-offs.
 
 ## Quick Reference
