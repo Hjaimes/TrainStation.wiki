@@ -1,5 +1,3 @@
-# Configuration Reference
-
 TrainStation configs are YAML files organized into sections. This page documents every setting with a quick-reference table and detailed explanations.
 
 **Jump to:** [Model](#model) · [Training](#training) · [Optimizer](#optimizer) · [Network](#network) · [Data](#data) · [Saving](#saving) · [Sampling](#sampling) · [Logging](#logging) · [Validation](#validation)
