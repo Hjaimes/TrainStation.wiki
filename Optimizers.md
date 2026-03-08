@@ -1,5 +1,3 @@
-# Optimizers
-
 TrainStation includes 10 built-in optimizers plus support for any PyTorch-compatible optimizer via dotted-path import.
 
 ## Quick Reference
