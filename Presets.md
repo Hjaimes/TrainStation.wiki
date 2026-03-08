@@ -1,5 +1,3 @@
-# Presets
-
 Presets are partial YAML configs that give you sensible defaults for a specific architecture and VRAM tier. They save you from configuring everything from scratch.
 
 ## How Presets Work
