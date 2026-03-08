@@ -1,5 +1,3 @@
-# Troubleshooting and FAQ
-
 ## Troubleshooting
 
 ### "Virtual environment not found"
